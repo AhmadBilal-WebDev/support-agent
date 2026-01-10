@@ -1,0 +1,49 @@
+{
+  "sidebarItems": [
+    {
+      "title": "Dashboard",
+      "href": "/dashboard",
+      "icon": "LayoutDashboard"
+    },
+    {
+      "title": "Support Agent",
+      "href": "/dashboard/support-agent",
+      "icon": "BookOpen"
+    },
+    {
+      "title": "Case History",
+      "href": "/dashboard/case-history",
+      "icon": "FolderOpen"
+    },
+    {
+      "title": "Analytics",
+      "href": "/dashboard/analytics",
+      "icon": "BarChart3"
+    },
+    {
+      "title": "Notifications",
+      "href": "/dashboard/notifications",
+      "icon": "Bell"
+    },
+    {
+      "title": "Profile & Settings",
+      "href": "/dashboard/profile-settings",
+      "icon": "UserCircle"
+    },
+    {
+      "title": "Support",
+      "href": "/dashboard/support",
+      "icon": "Headphones"
+    },
+    {
+      "title": "Users",
+      "href": "/dashboard/user-management",
+      "icon": "Users"
+    },
+    {
+      "title": "Lawyers",
+      "href": "/dashboard/lawyers-management",
+      "icon": "UserCheck"
+    }
+  ]
+}
