@@ -18,13 +18,13 @@ export default function SelectUserChat({
   return (
     <div>
       <div className="relative flex items-center">
-        {/* <div>
-              <SearchIcon className="absolute top-2 text-[#767676] h-[17.27px] w-[16.89px]" />
-            </div> */}
+        <SearchIcon className="absolute left-3 text-[#767676] h-[17px] w-[17px]" />
+
         <input
           type="search"
-          placeholder="Search or start new chart"
-          className="bg-[#E2E8F0] rounded-[12px] font-Roboto text-[14px] px-[10px] w-[258px] h-[35px] flex flex-row gap-[12px]"
+          placeholder="Search or start new chat"
+          className="bg-[#E2E8F0] rounded-[12px] font-Roboto text-[14px] 
+               pl-10 pr-3 w-[258px] h-[35px] outline-none"
         />
       </div>
 
@@ -45,13 +45,13 @@ export default function SelectUserChat({
         </div>
       </div>
 
-      <div className="w-full space-y-1 h-[63vh] overflow-y-auto scrollbar-thin">
+      <div className="w-full space-y-1 h-[calc(100vh-12.5rem)] overflow-y-auto scrollbar-thin">
         {users.map((items, index) => {
           return (
             <div
               key={index}
               onClick={() => onSelectUser(items)}
-              className={`w-[314px] max-h-[60px] py-[5px] px-[20px] rounded-[12px] flex flex-row gap-[12px] items-center ${
+              className={`w-[314px] max-h-[60px] hover:cursor-pointer py-[5px] px-[20px] rounded-[12px] flex flex-row gap-[12px] items-center ${
                 selectedUser?.id === index ? "bg-[#A19F9F33]" : "bg-white"
               }`}
             >
