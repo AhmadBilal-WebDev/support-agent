@@ -41,7 +41,6 @@ export default function BookingsPage() {
   return (
     <div className="py-3">
       <div className="w-full flex flex-col md:flex-row md:gap-3">
-        {/* 👥 User List */}
         <div
           className={`
             p-4 bg-white border border-[#E2E8F0] rounded-[12px]
@@ -56,7 +55,6 @@ export default function BookingsPage() {
           />
         </div>
 
-        {/* 💬 Chat Section */}
         <div
           className={`
             relative rounded-[12px]
