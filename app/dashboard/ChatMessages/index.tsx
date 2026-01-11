@@ -118,24 +118,27 @@ export default function ChatMessages({ selectedUser }: ChatMessagesProps) {
         ))}
       </div>
 
-      <div className="flex gap-4">
-        {buttons.map((items, index) => {
-          return (
-            <div className="flex justify-center items-center gap-1 w-full h-[44px] rounded-[12px] px-[20px] py-[10px] bg-[#10B77F1A]">
-              <Image
-                className="text-[#10B77F] h-[15.57px] w-[18.07px]"
-                src={items.icon}
-                alt="Img"
-              />
-              <button key={index} className="">
-                <p className="font-roboto font-normal text-[14px] text-[#000000]">
-                  {items.text}
-                </p>
-              </button>
-            </div>
-          );
-        })}
+     <div className="flex gap-4">
+  {buttons.map((items, index) => {
+    return (
+      <div
+        key={index}
+        className="flex justify-center items-center gap-1 w-full h-[44px] rounded-[12px] px-[20px] py-[10px] bg-[#10B77F1A]"
+      >
+        <Image
+          className="text-[#10B77F] h-[15.57px] w-[18.07px]"
+          src={items.icon}
+          alt="Img"
+        />
+        <button>
+          <p className="font-roboto font-normal text-[14px] text-[#000000]">
+            {items.text}
+          </p>
+        </button>
       </div>
+    );
+  })}
+</div>
 
       <div className="flex shrink-0  items-center justify-between gap-1 w-full max-h-[52px] relative">
         <button className="">
@@ -276,3 +279,4 @@ export default function ChatMessages({ selectedUser }: ChatMessagesProps) {
     </div>
   );
 }
+
