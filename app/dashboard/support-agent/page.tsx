@@ -1,32 +1,3 @@
-// "use client";
-
-// import { useState } from "react";
-// import SelectUser from "@/components/Dashboard/SelectUserChat";
-// import SelectMessage from "../ChatMessages";
-// import { contactUserChat, User } from "@/hooks/userContact";
-// import SelectUserChat from "@/components/Dashboard/SelectUserChat";
-// import ChatMessages from "../ChatMessages";
-
-// export default function BookingsPage() {
-//   const [selectedUser, setSelectedUser] = useState<User | null>(null);
-
-//   return (
-//     <div className="py-3 space-y-6">
-//       <div className="w-full flex space-x-1">
-//         <div className="flex flex-row p-[20px] max-h-[875px] w-[354px] bg-[#FFFFFF] border-[1px] border-[#E2E8F0] rounded-[12px]">
-//           <SelectUserChat
-//             users={contactUserChat}
-//             selectedUser={selectedUser}
-//             onSelectUser={setSelectedUser}
-//           />
-//         </div>
-//         <div className="h-[calc(100vh-88px)] w-full">
-//           <ChatMessages selectedUser={selectedUser} />
-//         </div>
-//       </div>
-//     </div>
-//   );
-// }
 "use client";
 
 import { useState } from "react";
